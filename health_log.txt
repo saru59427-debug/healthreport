@@ -1,0 +1,89 @@
+==========================================
+          PYSENTINEL MONITOR
+       SYSTEM HEALTH SNAPSHOT
+==========================================
+
+Date & Time: 2026-12-27 01:27:18
+
+DISK INFORMATION
+----------------------------------
+Total Space: 225.97 GB
+Used Space:  203.71 GB
+Free Space:  22.26 GB
+Free Space %: 9.85%
+
+FOLDER INFORMATION
+----------------------------------
+Scanned Folder: C:\Users\saru5\OneDrive\Desktop\health report
+Total Size:     11.69 KB
+
+TOP 5 LARGEST FILES
+----------------------------------
+1. monitor.py – 6.70 KB
+2. README.md – 4.99 KB
+
+==========================================
+       HEALTH REPORT COMPLETED
+==========================================
+
+---
+==========================================
+          PYSENTINEL MONITOR
+       SYSTEM HEALTH SNAPSHOT
+==========================================
+
+Date & Time: 2026-12-27 01:27:30
+
+DISK INFORMATION
+----------------------------------
+Total Space: 225.97 GB
+Used Space:  203.71 GB
+Free Space:  22.26 GB
+Free Space %: 9.85%
+
+FOLDER INFORMATION
+----------------------------------
+Scanned Folder: C:\Users\saru5\OneDrive\Desktop\health report
+Total Size:     12.39 KB
+
+TOP 5 LARGEST FILES
+----------------------------------
+1. monitor.py – 6.70 KB
+2. README.md – 4.99 KB
+3. health_log.txt – 721 bytes
+
+==========================================
+       HEALTH REPORT COMPLETED
+==========================================
+
+---
+==========================================
+          PYSENTINEL MONITOR
+       SYSTEM HEALTH SNAPSHOT
+==========================================
+
+Date & Time: 2026-12-27 01:33:34
+
+DISK INFORMATION
+----------------------------------
+Total Space: 225.97 GB
+Used Space:  203.94 GB
+Free Space:  22.03 GB
+Free Space %: 9.75%
+
+FOLDER INFORMATION
+----------------------------------
+Scanned Folder: C:\Users\saru5\OneDrive\Desktop\PySentinel
+Total Size:     13.13 KB
+
+TOP 5 LARGEST FILES
+----------------------------------
+1. monitor.py – 6.70 KB
+2. README.md – 4.99 KB
+3. health_log.txt – 1.44 KB
+
+==========================================
+       HEALTH REPORT COMPLETED
+==========================================
+
+---
